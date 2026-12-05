@@ -2,7 +2,7 @@
 
 **An AI agent team that investigates whether a sudden change in PM2.5 readings is a real pollution event, a sensor fault, or a data gap, and produces an evidence-backed incident report.**
 
-Live demo: https://sensorsleuth.vercel.app
+Live demo: https://sensorsleuth.vercel.app · [Judge brief (PDF)](docs/SensorSleuth-judge-brief.pdf)
 
 > All code in this repository was written between Dec 1 and Dec 7, 2026. No fake data: every reading comes live from OpenAQ, and every statistic is computed from those readings.
 
