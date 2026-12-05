@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body{background:radial-gradient(ellipse at top,#2a1d10,#0d0a07 70%) fixed;color:#fdf3e3}
+
+:focus-visible{outline:2px solid #f59e0b;outline-offset:2px}
+/* small screens: let grid children shrink and wide tables scroll inside their panel instead of widening the page */
+main .grid > * { min-width: 0; }
+main table { display: block; max-width: 100%; overflow-x: auto; }
+@layer base { main .grid { grid-template-columns: minmax(0, 1fr); } }
