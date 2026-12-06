@@ -4,6 +4,7 @@ import Sidebar, { MobileNav } from "@/components/Sidebar";
 import EvidenceGraph from "@/components/Graph";
 import { saveInvestigation, type HistoryItem } from "@/lib/history";
 import WhatIf from "@/components/WhatIf";
+import GuideView from "@/components/Guide";
 import { AskPanel, CompareView, CrossPanel, HistoryView, NetworkView, RadarView, type Station } from "@/components/Views";
 import { AutopsyPanel, FingerprintPanel, WindBadge, fingerprintOf } from "@/components/Insights";
 import Chart from "@/components/Chart";
@@ -145,6 +146,7 @@ export default function Home() {
 
       {view === "radar" && <RadarView onInvestigate={openStation} />}
       {view === "network" && <NetworkView center={center} onInvestigate={openStation} />}
+      {view === "guide" && <GuideView onStart={() => { setView("investigate"); window.scrollTo({ top: 0 }); }} />}
       {view === "history" && <HistoryView onRerun={rerun} />}
       {view === "compare" && <CompareView sensors={sensors} initial={sel} />}
       <div className={view === "investigate" ? "space-y-3" : "hidden"}>

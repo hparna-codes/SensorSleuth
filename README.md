@@ -51,6 +51,7 @@ Failure handling: each agent has a timeout; an agent that fails or is skipped ne
 
 ## Features
 - Investigation: verdict, competing hypotheses, Skeptic review, evidence strength breakdown, **clickable evidence tracing** (formula + the actual hourly measurements), agent activity log with raw validated outputs, propagation table (onset lag per neighbour), sensor reliability index, **sensor autopsy**, **event fingerprint + incident leaderboard**, **What-If simulator** (re-runs the deterministic detector with different thresholds / excluded neighbours / removed readings, clearly labelled as a simulation), **3D replay** (MapLibre; column height = PM2.5; speed 1x-10x), wind context (Open-Meteo weather model, labelled as modelled), cross-pollutant check, **Ask the investigation** (grounded Q&A, cited keys verified), Markdown/JSON export.
+- **In-app user guide** (sidebar → User guide): quick start, how to read a result, tools tour, glossary, troubleshooting.
 - Also: **evidence dependency graph** (what supports vs challenges the verdict), **investigation history** and cross-run incident similarity (stored only in the browser), inspectable **agent inputs** and outputs, anomaly filters, mobile navigation.
 - Network views: **Global radar** (active OpenAQ stations anywhere), **live feed** of rule-based anomaly detections, **hotspot clusters** (stations elevated together; nothing interpolated), **compare locations**.
 

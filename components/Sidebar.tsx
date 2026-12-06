@@ -9,7 +9,7 @@ const GROUPS: { title: string; items: { id: string; icon: string; label: string 
   { title: "Explore", items: [{ id: "sec-whatif", icon: "⚗", label: "What-if simulator" }, { id: "sec-fingerprint", icon: "✦", label: "Fingerprint & leaderboard" }, { id: "sec-autopsy", icon: "✚", label: "Sensor autopsy" }, { id: "sec-ask", icon: "?", label: "Ask the investigation" }, { id: "sec-cross", icon: "⚛", label: "Cross-pollutant" }] },
 ];
 
-const VIEWS = [{ id: "investigate", icon: "⌕", label: "Investigate" }, { id: "radar", icon: "◍", label: "Global radar" }, { id: "network", icon: "≋", label: "Live feed & hotspots" }, { id: "compare", icon: "⇋", label: "Compare locations" }, { id: "history", icon: "⟲", label: "History" }];
+const VIEWS = [{ id: "investigate", icon: "⌕", label: "Investigate" }, { id: "radar", icon: "◍", label: "Global radar" }, { id: "network", icon: "≋", label: "Live feed & hotspots" }, { id: "compare", icon: "⇋", label: "Compare locations" }, { id: "history", icon: "⟲", label: "History" }, { id: "guide", icon: "?", label: "User guide" }];
 
 export default function Sidebar({ inv, city, sensors, busy, view, setView }: { inv: Investigation | null; city: string; sensors: number; busy: boolean; view: string; setView: (v: string) => void }) {
   const [active, setActive] = useState("");
